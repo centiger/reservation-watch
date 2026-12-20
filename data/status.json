@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-20T16:10:54+09:00",
+  "checked_at": "2026-12-20T22:12:55+09:00",
   "results": [
     {
       "name": "재인폭포파크골프장",
       "date": "2026-11-14",
       "status": "판독 불가",
-      "reason": "접속/탐색 오류: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://booking.kakao.com/detail/ticketStore/72866\", w",
-      "final_url": "about:blank",
+      "reason": "개인 입장권 버튼을 고유하게 찾지 못했습니다.",
+      "final_url": "https://booking.kakao.com/detail/ticketStore/72866",
       "diagnostics": "__________2026-11-14"
     }
   ]
